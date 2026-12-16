@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مدیریت کاتالوگ شستا</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div>
+<div class="identity"><span class="mark" dir="ltr">S.</span>مدیریت کاتالوگ شستا</div>
+<span class="brand" dir="ltr">SHASTA  /  PRODUCT CMS</span><span class="pill">دموی تعاملی</span>
+</div></header>
+<main>
+<div class="title row"><div><h1>محصولات شرکت‌ها</h1><p>ویرایش اطلاعات محصول و پیش‌نمایش کارت در وب‌سایت</p></div>
+<label>فیلتر بر اساس استان<select id="region"><option value="">همهٔ استان‌ها</option></select></label></div>
+<div class="grid workspace">
+<section class="panel"><div class="row"><h2>فهرست محصولات</h2><span class="pill" id="count"></span></div>
+<div class="grid" id="catalog"></div></section>
+<section class="panel"><div class="row"><h2>ویرایش محصول</h2><small id="code" dir="ltr"></small></div>
+<div class="preview"><small>پیش‌نمایش زنده</small><h2 id="headline"></h2><span id="byline"></span></div>
+<form class="grid" id="edit">
+<label>نام محصول<input id="product" maxlength="55" required pattern=".*\S.*"></label>
+<label>شرکت تولیدکننده<select id="company"></select></label>
+<div class="row"><button class="primary">ذخیره در دمو</button><small role="status" id="status"></small></div>
+</form></section></div>
+<footer>مسعود معینی · نمونهٔ کاتالوگ · تمام داده‌ها و نام‌های نمونه ساختگی هستند.</footer>
+</main>
+</body>
+</html>
