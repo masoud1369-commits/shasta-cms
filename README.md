@@ -2,7 +2,7 @@
 
 [فارسی](README.fa.md) · [Mobile screenshot](screens/mobile.png) · [Download demo](https://github.com/masoud1369-commits/shasta-cms/archive/HEAD.zip) · [Portfolio](https://github.com/masoud1369-commits/project-portfolio)
 
-A customer knows the province. A buyer knows the manufacturer. An editor should only enter the product once.
+I built the complete [Shasta website · ssic.ir](https://ssic.ir/). This repository isolates one decision from the catalog: where should a company name live when it appears on many product cards?
 
 ![Demo: a filtered product list beside an editable product card](screens/desktop.png)
 
@@ -13,6 +13,8 @@ A customer knows the province. A buyer knows the manufacturer. An editor should 
 I built a **PHP content layer on WordPress**. Products have revisions and featured images. Four hierarchical taxonomies connect each entry to its company, holding, product group and province. A shared company profile keeps a name change from turning into dozens of product edits.
 
 I separated the data model from the Elementor widgets and shortcode. Editors can change the directory layout without duplicating records. The broader CMS includes an interactive province map and editable organization chart.
+
+In [Catalog.php](Catalog.php), the product holds a company ID. Registering a new name under that ID changes what both cards display. The example takes province and holding from the company; the website has independent taxonomies for them.
 
 ### Project architecture
 
